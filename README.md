@@ -1,61 +1,14 @@
-# Welcome to your OnSpace project
+Desenvolvi um portfólio pessoal, utilizando tecnologias como o Nuxt.js 4, Vue.js 3 e Vuetify 3. Para aprimorar a experiência, integrei bibliotecas como TypeIt (para animações dinâmicas) e Material Design Icons (para consistência visual). Além disso, o formulário de contato utiliza o Formspree, garantindo envios de e-mail diretos e confiáveis. Toda a arquitetura foi construída para entregar uma experiência do usuário (UX) excepcional e refletir meu foco em código organizado e responsividade total.
 
-## How can I edit this code?
+🎯 Principais Funcionalidades & Recursos
 
-There are several ways of editing your application.
+∙ Contato Direto Funcional com Formspree: O formulário foi integrado com o Formspree para garantir o envio direto e confiável de mensagens para o meu e-mail, além de disponibilizar links para redes sociais.
 
-**Use OnSpace**
+∙ "Sobre Mim" Um modal interativo para apresentar de forma clara minha trajetória, formações e hard skills.
 
-Simply visit the [OnSpace Project]() and start prompting.
+∙ Vitrine de Projetos: Cards responsivos que se conectam ao GitHub para exibir minhas criações, destacando as tecnologias utilizadas.
 
-Changes made via OnSpace will be committed automatically to this repo.
+∙ Navegação Fluida: Barra de navegação fixa com scroll suave e um design totalmente otimizado para mobile.
 
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in OnSpace.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [OnSpace]() and click on Share -> Publish.
+🛠️ Stack Principal
+Nuxt.js 4 | Vue.js 3 | Vuetify 3 | Formspree | TypeIt | CSS3
